@@ -1,0 +1,25 @@
+# 本地归档与历史打包文件（不入库）
+_归档_历史原型与旧包/
+白苇渡四夜/交接/*.zip
+*.zip
+*.rar
+*.7z
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Dora SSR / 编辑器 / 系统临时文件
+.dora/
+.vscode/
+.idea/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 临时实机验证输出（保留核心预览，忽略临时跑测产物）
+白苇渡四夜/实机截图/

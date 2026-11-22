@@ -1,0 +1,12 @@
+﻿白苇渡 · r13 四夜试玩包
+
+给玩家
+
+先把整个 ZIP 解压到电脑上的任意文件夹。安装或打开 Dora SSR 1.10.2，在解压后的工程文件夹中运行 运行白苇渡.ps1。也可在 Dora IDE 中打开 game 文件夹，运行 init.lua。
+Dora SSR 官方下载：https://github.com/IppClub/Dora-SSR/releases/tag/v1.10.2
+
+首次游玩从第一夜开场信笺开始。此包不带存档，曾游玩的电脑会读取 Dora 本机存档。E 或 Space 翻页，WASD 移动，E 交互，R 摇铃，鼠标左键攻击，M 查看世界地图。完整玩法见同目录 README.md。
+
+可以复制给你的 Agent
+
+请解压《白苇渡》试玩包，用 Dora SSR 1.10.2 打开并运行解压后的 game/init.lua。若没有 Dora SSR，请从上述官方发行页按我的电脑平台安装。Windows 上也可以先启动 Dora SSR，再在解压目录用 PowerShell 运行 ./运行白苇渡.ps1。请保留 game 的完整目录结构，确认进入第一夜开场信笺后把游戏窗口留给我。
